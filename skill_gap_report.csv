@@ -1,0 +1,26 @@
+skill,industry_demand_pct,intern_coverage_pct,gap_score,gap_severity
+Rest Apis,40.0,6.0,34.0,High
+Docker,40.0,8.5,31.5,High
+Ci/Cd,30.0,0.0,30.0,Medium
+Sql,80.0,59.0,21.0,Medium
+A/B Testing,20.0,0.0,20.0,Medium
+Spark,20.0,0.0,20.0,Medium
+Cloud Computing,30.0,16.0,14.0,Medium
+Pytorch,20.0,6.0,14.0,Medium
+Node.Js,20.0,8.0,12.0,Medium
+Tensorflow,20.0,8.0,12.0,Medium
+Git,50.0,40.0,10.0,Low
+React,20.0,10.5,9.5,Low
+Kubernetes,20.0,11.5,8.5,Low
+Deep Learning,20.0,17.5,2.5,Low
+Communication,80.0,86.0,0.0,Low
+Problem Solving,60.0,72.5,0.0,Low
+Python,60.0,75.0,0.0,Low
+Excel,50.0,77.5,0.0,Low
+Statistics,40.0,50.0,0.0,Low
+Tableau,30.0,30.5,0.0,Low
+Agile,30.0,34.5,0.0,Low
+Data Visualization,20.0,53.0,0.0,Low
+Power Bi,20.0,22.0,0.0,Low
+Critical Thinking,20.0,72.0,0.0,Low
+Teamwork,20.0,88.5,0.0,Low

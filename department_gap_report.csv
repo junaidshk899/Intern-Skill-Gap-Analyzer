@@ -1,0 +1,49 @@
+department,skill,intern_coverage,industry_demand,gap
+Data Science,Sql,69.7,100.0,30.3
+Data Science,Statistics,39.4,100.0,60.6
+Data Science,Deep Learning,18.2,66.7,48.5
+Data Science,Tensorflow,48.5,66.7,18.2
+Data Science,Pytorch,36.4,66.7,30.3
+Data Science,Data Visualization,54.5,66.7,12.1
+Data Science,Tableau,27.3,66.7,39.4
+Data Science,Cloud Computing,9.1,66.7,57.6
+Software Engineering,Python,64.3,100.0,35.7
+Software Engineering,Rest Apis,28.6,100.0,71.4
+Software Engineering,Docker,40.5,100.0,59.5
+Software Engineering,Git,31.0,100.0,69.0
+Software Engineering,Problem Solving,78.6,100.0,21.4
+Software Engineering,React,50.0,66.7,16.7
+Software Engineering,Node.Js,38.1,66.7,28.6
+Software Engineering,Agile,42.9,66.7,23.8
+Business Analysis,Requirements Gathering,33.3,100.0,66.7
+Business Analysis,Uml,53.3,100.0,46.7
+Business Analysis,Bpmn,53.3,100.0,46.7
+Business Analysis,Sql,56.7,100.0,43.3
+Business Analysis,Excel,86.7,100.0,13.3
+Business Analysis,Stakeholder Management,40.0,100.0,60.0
+Business Analysis,Communication,86.7,100.0,13.3
+Business Analysis,Project Management,60.0,100.0,40.0
+Marketing,Google Analytics,48.5,100.0,51.5
+Marketing,Seo,63.6,100.0,36.4
+Marketing,Content Creation,42.4,100.0,57.6
+Marketing,Social Media,39.4,100.0,60.6
+Marketing,Excel,78.8,100.0,21.2
+Marketing,Communication,78.8,100.0,21.2
+Marketing,Tableau,30.3,100.0,69.7
+Marketing,Marketing Strategy,0.0,100.0,100.0
+Finance,Financial Modeling,48.4,100.0,51.6
+Finance,Excel,74.2,100.0,25.8
+Finance,Vba,45.2,100.0,54.8
+Finance,Sql,67.7,100.0,32.3
+Finance,Bloomberg,45.2,100.0,54.8
+Finance,Risk Analysis,38.7,100.0,61.3
+Finance,Python,80.6,100.0,19.4
+Finance,Statistics,51.6,100.0,48.4
+HR Tech,Hrms,61.3,100.0,38.7
+HR Tech,Recruitment,48.4,100.0,51.6
+HR Tech,Employee Relations,38.7,100.0,61.3
+HR Tech,Payroll Systems,51.6,100.0,48.4
+HR Tech,Excel,83.9,100.0,16.1
+HR Tech,Communication,90.3,100.0,9.7
+HR Tech,Project Management,35.5,100.0,64.5
+HR Tech,Sql,54.8,100.0,45.2
